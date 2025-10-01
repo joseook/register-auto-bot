@@ -1,0 +1,73 @@
+{
+    "site": {
+        "nome": "Facebook - Página de Cadastro",
+        "url": "https://www.facebook.com/reg/",
+        "timeout": 15
+    },
+    "campos": {
+        "primeiro_nome": {
+            "localizador": "name",
+            "valor": "firstname",
+            "tipo": "texto"
+        },
+        "ultimo_nome": {
+            "localizador": "name",
+            "valor": "lastname",
+            "tipo": "texto"
+        },
+        "email": {
+            "localizador": "name",
+            "valor": "reg_email__",
+            "tipo": "email"
+        },
+        "confirmar_email": {
+            "localizador": "name",
+            "valor": "reg_email_confirmation__",
+            "tipo": "email"
+        },
+        "senha": {
+            "localizador": "name",
+            "valor": "reg_passwd__",
+            "tipo": "senha"
+        }
+    },
+    "elementos_especiais": {
+        "data_nascimento_dia": {
+            "localizador": "name",
+            "valor": "birthday_day",
+            "tipo": "select",
+            "valor_selecionado": "15"
+        },
+        "data_nascimento_mes": {
+            "localizador": "name",
+            "valor": "birthday_month",
+            "tipo": "select",
+            "valor_selecionado": "6"
+        },
+        "data_nascimento_ano": {
+            "localizador": "name",
+            "valor": "birthday_year",
+            "tipo": "select",
+            "valor_selecionado": "1990"
+        },
+        "genero_masculino": {
+            "localizador": "css_selector",
+            "valor": "input[name='sex'][value='2']",
+            "tipo": "radio"
+        },
+        "botao_submit": {
+            "localizador": "name",
+            "valor": "websubmit",
+            "tipo": "botao"
+        }
+    },
+    "validacao_sucesso": {
+        "tipo": "url_contem",
+        "valor": "checkpoint"
+    },
+    "configuracoes_avancadas": {
+        "scroll_antes_interacao": true,
+        "pausa_entre_campos": 1.0,
+        "tentar_multiplos_localizadores": true
+    }
+}

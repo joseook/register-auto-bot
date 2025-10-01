@@ -1,0 +1,45 @@
+{
+    "site": {
+        "nome": "Amazon - Página de Cadastro",
+        "url": "https://www.amazon.com/ap/register",
+        "timeout": 15
+    },
+    "campos": {
+        "nome": {
+            "localizador": "id",
+            "valor": "ap_customer_name",
+            "tipo": "texto"
+        },
+        "email": {
+            "localizador": "id",
+            "valor": "ap_email",
+            "tipo": "email"
+        },
+        "senha": {
+            "localizador": "id",
+            "valor": "ap_password",
+            "tipo": "senha"
+        },
+        "confirmar_senha": {
+            "localizador": "id",
+            "valor": "ap_password_check",
+            "tipo": "senha"
+        }
+    },
+    "elementos_especiais": {
+        "botao_submit": {
+            "localizador": "id",
+            "valor": "continue",
+            "tipo": "botao"
+        }
+    },
+    "validacao_sucesso": {
+        "tipo": "url_contem",
+        "valor": "verify-email"
+    },
+    "configuracoes_avancadas": {
+        "scroll_antes_interacao": true,
+        "pausa_entre_campos": 1.0,
+        "tentar_multiplos_localizadores": true
+    }
+}

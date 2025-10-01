@@ -1,0 +1,51 @@
+{
+    "site": {
+        "nome": "GitHub - Página de Cadastro",
+        "url": "https://github.com/signup",
+        "timeout": 15
+    },
+    "campos": {
+        "email": {
+            "localizador": "id",
+            "valor": "email",
+            "tipo": "email"
+        },
+        "senha": {
+            "localizador": "id",
+            "valor": "password",
+            "tipo": "senha"
+        },
+        "confirmar_senha": {
+            "localizador": "id",
+            "valor": "password_confirmation",
+            "tipo": "senha"
+        },
+        "usuario": {
+            "localizador": "id",
+            "valor": "login",
+            "tipo": "texto"
+        }
+    },
+    "elementos_especiais": {
+        "checkbox_newsletter": {
+            "localizador": "id",
+            "valor": "opt_in",
+            "tipo": "checkbox",
+            "obrigatorio": false
+        },
+        "botao_submit": {
+            "localizador": "css_selector",
+            "valor": "button[data-continue-to='password-container']",
+            "tipo": "botao"
+        }
+    },
+    "validacao_sucesso": {
+        "tipo": "url_contem",
+        "valor": "password"
+    },
+    "configuracoes_avancadas": {
+        "scroll_antes_interacao": true,
+        "pausa_entre_campos": 0.5,
+        "tentar_multiplos_localizadores": true
+    }
+}

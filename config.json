@@ -1,0 +1,61 @@
+{
+    "site": {
+        "nome": "LambdaTest E-commerce Playground",
+        "url": "https://ecommerce-playground.lambdatest.io/index.php?route=account/register",
+        "timeout": 10
+    },
+    "campos": {
+        "primeiro_nome": {
+            "localizador": "id",
+            "valor": "input-firstname",
+            "tipo": "texto"
+        },
+        "ultimo_nome": {
+            "localizador": "id", 
+            "valor": "input-lastname",
+            "tipo": "texto"
+        },
+        "email": {
+            "localizador": "id",
+            "valor": "input-email", 
+            "tipo": "email"
+        },
+        "telefone": {
+            "localizador": "id",
+            "valor": "input-telephone",
+            "tipo": "telefone"
+        },
+        "senha": {
+            "localizador": "id",
+            "valor": "input-password",
+            "tipo": "senha"
+        },
+        "confirmar_senha": {
+            "localizador": "id",
+            "valor": "input-confirm",
+            "tipo": "senha"
+        }
+    },
+    "elementos_especiais": {
+        "checkbox_privacidade": {
+            "localizador": "id",
+            "valor": "input-agree",
+            "tipo": "checkbox",
+            "obrigatorio": true
+        },
+        "botao_submit": {
+            "localizador": "css_selector",
+            "valor": "input[value='Continue']",
+            "tipo": "botao"
+        }
+    },
+    "validacao_sucesso": {
+        "tipo": "titulo_contem",
+        "valor": "Your Account Has Been Created!"
+    },
+    "configuracoes_avancadas": {
+        "scroll_antes_interacao": true,
+        "pausa_entre_campos": 0.5,
+        "tentar_multiplos_localizadores": true
+    }
+}
